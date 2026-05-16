@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen antialiased text-slate-900;
+    font-family: theme("fontFamily.sans");
+    background: linear-gradient(165deg, #f8faf9 0%, #eef5f3 45%, #e5f0ec 100%);
+  }
+
+  #root {
+    @apply flex min-h-screen flex-col;
+  }
+}
+
+@layer utilities {
+  .animate-check {
+    animation: pulse-soft 1.4s ease-in-out infinite;
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
